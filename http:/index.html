@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>موقعي</title>
+<style>
+body{font-family:sans-serif;background:#f4f4f4;margin:0;padding:20px;text-align:center}
+.box{background:white;padding:25px;border-radius:15px;max-width:500px;margin:auto}
+button{background:#111;color:white;border:0;padding:12px 25px;border-radius:10px;font-size:16px}
+input{width:90%;padding:12px;margin:10px 0;border:1px solid #ddd;border-radius:10px}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>أهلاً فيك</h1>
+<p>هذا موقعي الجديد، تم إنشاؤه بنجاح.</p>
+<input type="text" id="name" placeholder="اكتب اسمك هنا">
+<br>
+<button onclick="sayHello()">اضغط هنا</button>
+<p id="result"></p>
+</div>
+<script>
+function sayHello(){
+let n=document.getElementById('name').value;
+if(n=="") n="صديقي";
+http://document.getElementById('result').innerText="أهلاً فيك يا "+n;
+}
+</script>
+</body>
+</html>
