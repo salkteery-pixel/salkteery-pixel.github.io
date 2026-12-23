@@ -1,1 +1,0 @@
-# salkteery-pixel.github.io
